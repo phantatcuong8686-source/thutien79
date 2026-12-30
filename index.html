@@ -71,6 +71,7 @@ button{font:inherit;cursor:pointer}
 .chip.over{border-color:#e7a29c;background:var(--bad-bg);color:var(--bad)}
 .chip.due small,.chip.over small{color:inherit}
 .info .tel{font-size:14px;color:var(--muted);margin-top:2px}
+.tq h3{margin:16px 0 4px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.tq h3:first-child{margin-top:0}.tq .r{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}.tq .r span:first-child{color:var(--muted)}.tq .r b{text-align:right;font-variant-numeric:tabular-nums}
 .stack{display:flex;flex-direction:column;gap:16px}
 .tabs{display:flex;gap:8px;padding:14px 16px 0;max-width:480px;margin:0 auto}
 .tabs button{flex:1;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--muted);font-size:16px;font-weight:700}
@@ -88,7 +89,7 @@ button{font:inherit;cursor:pointer}
 <div class="wrap">
   <header>
     <div class="hrow">
-      <img class="logo" alt="Tài chính Lào 79" src="data:image/jpeg;base64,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">
+      <img class="logo" alt="Tài chính Lào 79" src="icon-192.png">
       <div class="tx">
         <div class="top"><span>Hôm nay đã thu</span><span id="today"></span></div>
         <div class="big" id="total">0 đ</div>
@@ -99,6 +100,7 @@ button{font:inherit;cursor:pointer}
   <div class="tabs hide" id="tabs">
     <button type="button" id="tabThu" class="on">Thu tiền</button>
     <button type="button" id="tabMoi">Thêm hợp đồng</button>
+    <button type="button" id="tabTq">Tổng quan</button>
   </div>
   <main>
     <section class="card" id="pinCard">
@@ -139,6 +141,10 @@ button{font:inherit;cursor:pointer}
       <h2>Đã thu hôm nay</h2>
       <div id="list"><div class="empty">Chưa có lượt thu nào.</div></div>
     </section>
+    </div>
+
+    <div class="stack hide" id="tqTab">
+      <section class="card"><h2>Tổng quan sổ</h2><div id="tqBody" class="empty">Đang tải...</div></section>
     </div>
 
     <div class="stack hide" id="moiTab">
@@ -195,11 +201,11 @@ button{font:inherit;cursor:pointer}
 
 <script>
 (function(){
-  var API_URL="https://script.google.com/macros/s/AKfycbzheJpxbR1BsRGy6wcAb5w4XZjP6qkB3r6UG5CpRfAnq6RJBPTyMhO22lavJhI3-iw1fw/exec";
+  var API_URL="https://script.google.com/macros/s/AKfycbxFEpgmHYZPg0hCIe5o0AQOmnksLi370i_-Z1zM9D9kxDiQ-Msm86OcUJiAahYqj2ElfQ/exec";
   function Runner(){
     var ok=function(){},bad=function(){};
     var o={withSuccessHandler:function(f){ok=f;return o},withFailureHandler:function(f){bad=f;return o}};
-    ["loadAll","record","cancelEntry","addContract"].forEach(function(name){
+    ["loadAll","record","cancelEntry","addContract","getOverview"].forEach(function(name){
       o[name]=function(){
         var args=Array.prototype.slice.call(arguments);
         fetch(API_URL,{method:"POST",redirect:"follow",body:JSON.stringify({fn:name,args:args})})
@@ -468,9 +474,11 @@ button{font:inherit;cursor:pointer}
     S.tab=t;
     $("thuTab").classList.toggle("hide",t!=="thu");
     $("moiTab").classList.toggle("hide",t!=="moi");
+    $("tqTab").classList.toggle("hide",t!=="tq");
     $("tabThu").classList.toggle("on",t==="thu");
     $("tabMoi").classList.toggle("on",t==="moi");
-    if(t==="moi")renderNew();else render();
+    $("tabTq").classList.toggle("on",t==="tq");
+    if(t==="moi")renderNew();else if(t==="tq")loadTq();else render();
   }
   function nNotice(kind,text){
     var n=$("nNotice");
@@ -514,6 +522,17 @@ button{font:inherit;cursor:pointer}
   $("kFlat").addEventListener("click",function(){N.kind="flat";renderNew()});
   $("tabThu").addEventListener("click",function(){setTab("thu")});
   $("tabMoi").addEventListener("click",function(){setTab("moi")});
+  $("tabTq").addEventListener("click",function(){setTab("tq")});
+  function loadTq(){
+    var b=$("tqBody");b.className="empty";b.textContent="Đang tải...";
+    run("getOverview",S.pin).then(function(rows){
+      b.className="tq";b.textContent="";
+      rows.forEach(function(r){
+        if(r.h)b.append(h("h3",null,r.a));
+        else b.append(h("div",{class:"r"},h("span",null,r.a),h("b",null,r.b)));
+      });
+    }).catch(function(e){b.className="msg bad";b.textContent=errText(e)||"Chưa tải được."});
+  }
 
   async function createContract(){
     if(N.busy)return;
