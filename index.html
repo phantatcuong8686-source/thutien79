@@ -71,7 +71,7 @@ button{font:inherit;cursor:pointer}
 .chip.over{border-color:#e7a29c;background:var(--bad-bg);color:var(--bad)}
 .chip.due small,.chip.over small{color:inherit}
 .info .tel{font-size:14px;color:var(--muted);margin-top:2px}
-.tq h3{margin:16px 0 4px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.tq h3:first-child{margin-top:0}.tq .r{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}.tq .r span:first-child{color:var(--muted)}.tq .r b{text-align:right;font-variant-numeric:tabular-nums}
+.tq h3{margin:16px 0 4px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.tq h3:first-child{margin-top:0}.tq .r{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}.tq .r span:first-child{color:var(--muted)}.tq .r b{text-align:right;font-variant-numeric:tabular-nums}.tq .r.bad span:first-child,.tq .r.bad b{color:var(--bad);font-weight:700}.tq .r.hi{background:#e6efff;border-radius:10px;padding:12px 10px;margin:4px 0;border-top:0}.tq .r.hi span:first-child,.tq .r.hi b{color:#0b4fb3;font-weight:700}.tq .r.hi b{font-size:18px}
 .stack{display:flex;flex-direction:column;gap:16px}
 .tabs{display:flex;gap:8px;padding:14px 16px 0;max-width:480px;margin:0 auto}
 .tabs button{flex:1;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--muted);font-size:16px;font-weight:700}
@@ -529,7 +529,12 @@ button{font:inherit;cursor:pointer}
       b.className="tq";b.textContent="";
       rows.forEach(function(r){
         if(r.h)b.append(h("h3",null,r.a));
-        else b.append(h("div",{class:"r"},h("span",null,r.a),h("b",null,r.b)));
+        else{
+          var f=fold(r.a),cls="r";
+          if((f.indexOf("cham")>=0||f.indexOf("qua han")>=0)&&digits(r.b)>0)cls+=" bad";
+          else if(f.indexOf("tong con")===0)cls+=" hi";
+          b.append(h("div",{class:cls},h("span",null,r.a),h("b",null,r.b)));
+        }
       });
     }).catch(function(e){b.className="msg bad";b.textContent=errText(e)||"Chưa tải được."});
   }
